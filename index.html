@@ -503,7 +503,7 @@ body.opening #fx{z-index:61}
     <div class="gstage no-burst">
       <div class="gtix3d" id="giftTix" data-g="0">
         <i class="grays" aria-hidden="true"></i>
-      <div class="gticket" data-g="0" role="button" tabindex="0" aria-label="茸茸小狗的票根，回车翻面">
+      <div class="gticket" data-g="0" role="button" tabindex="0" aria-label="毛绒绒小狗的票根，回车翻面">
         <div class="gface gf-front">
           <span class="gstub"><i class="gbar"></i><b class="kai">票根</b></span>
           <span class="gart">
@@ -521,14 +521,14 @@ body.opening #fx{z-index:61}
                           <circle cx="60" cy="72" r="4.4" fill="#ffd36b" stroke="#d99520" stroke-width="1.2"/>
                         </svg>
           </span>
-          <span class="ginfo"><b class="gname kai">茸茸小狗</b><small class="kai">一只会摇尾巴的暖冬限定</small></span>
+          <span class="ginfo"><b class="gname kai">毛绒绒小狗</b><small class="kai">一只会摇尾巴的暖冬限定</small></span>
         </div>
         <div class="gface gf-back">
           <span class="gstub"><i class="gbar"></i><b class="kai">存根</b></span>
-          <span class="gbd"><em>兑换码</em><code>3-1-7015</code><small class="kai">抱走它 · 需本人到场</small></span>
+          <span class="gbd"><em>兑换码</em><code>3-1-7015</code><small class="kai">看家小能手</small></span>
         </div>
       </div>
-      <div class="gticket" data-g="1" role="button" tabindex="0" aria-label="拍立得的票根，回车翻面">
+      <div class="gticket" data-g="1" role="button" tabindex="0" aria-label="拍立得相机的票根，回车翻面">
         <div class="gface gf-front">
           <span class="gstub"><i class="gbar"></i><b class="kai">票根</b></span>
           <span class="gart">
@@ -536,14 +536,14 @@ body.opening #fx{z-index:61}
                           <rect x="26" y="12" width="68" height="50" rx="7" fill="#fffaf2"/>
                           <rect x="26" y="12" width="68" height="13" rx="7" fill="#e3d8c6"/>
                           <rect x="32" y="30" width="6" height="26" fill="#ff5c5c"/><rect x="40" y="30" width="6" height="26" fill="#ffb84d"/><rect x="48" y="30" width="6" height="26" fill="#6fd39a"/>
-                          <circle cx="74" cy="44" r="14" fill="#2b2440"/><circle cx="74" cy="44" r="9" fill="#4a3f6b"/><circle cx="70" cy="40" r="3.2" fill="#9fb6ff" opacity=".85"/>
+                          <rect x="26" y="12" width="68" height="50" rx="7" fill="none" stroke="#c19a78" stroke-width="2.5"/><circle cx="74" cy="44" r="14" fill="#2b2440"/><circle cx="74" cy="44" r="9" fill="#4a3f6b"/><circle cx="70" cy="40" r="3.2" fill="#9fb6ff" opacity=".85"/>
                           <rect x="58" y="15" width="11" height="7" rx="2" fill="#c9bda9"/>
                           <rect x="38" y="58" width="44" height="16" rx="2" fill="#fff" stroke="#ddd2c0"/>
                           <path d="M44 70 l8 -7 l6 5 l7 -8 l7 10z" fill="#bfe3c6"/>
                           <circle cx="80" cy="63" r="3" fill="#ffd36b"/>
                         </svg>
           </span>
-          <span class="ginfo"><b class="gname kai">拍立得</b><small class="kai">随叫随到 · 拍完立刻洗给你</small></span>
+          <span class="ginfo"><b class="gname kai">拍立得相机</b><small class="kai">随叫随到 · 拍完立刻洗给你</small></span>
         </div>
         <div class="gface gf-back">
           <span class="gstub"><i class="gbar"></i><b class="kai">存根</b></span>
@@ -571,10 +571,10 @@ body.opening #fx{z-index:61}
         </div>
         <div class="gface gf-back">
           <span class="gstub"><i class="gbar"></i><b class="kai">存根</b></span>
-          <span class="gbd"><em>兑换码</em><code>2-2-2003</code><small class="kai">现在，你来当写故事的人</small></span>
+          <span class="gbd"><em>兑换码</em><code>2-2-2003</code><small class="kai">余生由你执笔</small></span>
         </div>
       </div>
-      <div class="gticket gold" data-g="3" role="button" tabindex="0" aria-label="神秘礼物的票根，回车翻面">
+      <div class="gticket gold" data-g="3" role="button" tabindex="0" aria-label="神秘大礼的票根，回车翻面">
         <div class="gface gf-front">
           <span class="gstub"><i class="gbar"></i><b class="kai">票根</b></span>
           <span class="gart">
@@ -591,7 +591,7 @@ body.opening #fx{z-index:61}
                           <g fill="#fff3c4"><circle cx="24" cy="20" r="2"/><circle cx="98" cy="26" r="2.4"/><circle cx="104" cy="62" r="1.8"/></g>
                         </svg>
           </span>
-          <span class="ginfo"><b class="gname kai">神秘礼物</b><small class="kai">留到最后 · 一定很闪</small></span>
+          <span class="ginfo"><b class="gname kai">神秘大礼</b><small class="kai">也许这就是我向往的生活</small></span>
         </div>
         <div class="gface gf-back">
           <span class="gstub"><i class="gbar"></i><b class="kai">存根</b></span>
@@ -678,6 +678,12 @@ const el = (tag, attrs = {}, parent) => { const e = document.createElementNS(SVG
 const App = { started: false, celebrating: false };
 const embedded = window.parent !== window;
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+/* ---- 刷新后一律回到第一页（蛋糕页），不沿用浏览器记住的滚动位置 ---- */
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+const backToTop = () => window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+backToTop();
+addEventListener('load', backToTop);
 
 /* ---------- 照片下方的小字：想改文字只改这里 ----------
    按相册里照片的顺序填，第 1 项 = 第 1 张照片，第 2 项 = 第 2 张，以此类推。
@@ -1725,7 +1731,7 @@ addEventListener('keydown', e => {
     setTimeout(() => {
       setActive(g);
       modal.classList.add('modal-open');
-      footTip.textContent = gold ? '✨ 压轴的神秘礼物 · 点票根翻到背面' : '点一下票根，翻到背面看兑换码';
+      footTip.textContent = gold ? '✨ 压轴的神秘大礼 · 点票根翻到背面' : '点一下票根，翻到背面看兑换码';
       flipBtn.textContent = '翻到背面 ↻';
       $('#giftClose').focus({ preventScroll: true });
     }, reducedMotion.matches ? 0 : 430);
