@@ -212,10 +212,9 @@ body.party .hero-title{opacity:0;transform:translateY(-20px)}
 .sign span{outline:none;border-bottom:1px dashed rgba(160,80,110,.4);padding:0 4px}
 .back .art{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center}
 .back .art svg{width:min(300px,70%);height:auto}
-.back .art h3{margin-top:10px;font-size:26px;letter-spacing:.15em}
+.back .art h3{margin-top:10px;font-size:clamp(20px,6vw,26px);letter-spacing:.15em}
 .back .qrcard{position:absolute;right:14px;bottom:66px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 5px 4px;background:rgba(255,255,255,.78);border:1px solid rgba(200,120,150,.32);border-radius:10px}
 .back .qrcard svg{width:56px;height:56px;display:block}
-.back .qrcard span{font-size:9px;opacity:.62;letter-spacing:.04em}
 .face .foot-btns{display:flex;align-items:center;gap:8px}
 .save-box{width:min(420px,92vw);max-height:88vh;display:flex;flex-direction:column;align-items:center;gap:12px}
 .save-box img{width:min(340px,84vw);border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
@@ -668,13 +667,12 @@ body.opening #fx{z-index:61}
       <div class="face back">
         <div class="art kai">
           <svg viewBox="0 0 300 230" id="backArt"></svg>
-          <h3>生日快乐</h3>
-          <p style="margin-top:8px;opacity:.7">今天的你，是全世界的主角</p>
+          <h3>祝萱宝29岁生日快乐</h3>
+          <p style="margin-top:8px;opacity:.7">愿甜蜜和幸福永远伴随着你</p>
           <p style="margin-top:10px;font-size:15px;opacity:.62;letter-spacing:.05em">2026年12月30日</p>
         </div>
         <div class="qrcard">
           <svg viewBox="0 0 29 29" role="img" aria-label="二维码，扫码可再次打开这个页面" shape-rendering="crispEdges"><path fill="#4a2a35" d="M0 0h7v1h-7zM8 0h1v1h-1zM10 0h2v1h-2zM13 0h1v1h-1zM15 0h2v1h-2zM18 0h1v1h-1zM20 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM11 1h2v1h-2zM14 1h4v1h-4zM19 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM12 2h3v1h-3zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h3v1h-3zM12 4h2v1h-2zM17 4h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h2v1h-2zM13 5h2v1h-2zM16 5h2v1h-2zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM12 7h4v1h-4zM18 7h3v1h-3zM1 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM15 8h1v1h-1zM17 8h5v1h-5zM24 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM0 9h1v1h-1zM3 9h1v1h-1zM5 9h1v1h-1zM8 9h4v1h-4zM13 9h2v1h-2zM17 9h2v1h-2zM20 9h2v1h-2zM25 9h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h4v1h-4zM13 10h1v1h-1zM15 10h1v1h-1zM19 10h2v1h-2zM22 10h2v1h-2zM25 10h4v1h-4zM0 11h4v1h-4zM5 11h1v1h-1zM7 11h6v1h-6zM14 11h1v1h-1zM17 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM27 11h1v1h-1zM1 12h2v1h-2zM4 12h1v1h-1zM6 12h7v1h-7zM14 12h1v1h-1zM16 12h3v1h-3zM20 12h1v1h-1zM23 12h1v1h-1zM26 12h2v1h-2zM0 13h1v1h-1zM2 13h2v1h-2zM5 13h1v1h-1zM7 13h1v1h-1zM10 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM18 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM26 13h1v1h-1zM0 14h5v1h-5zM6 14h4v1h-4zM14 14h4v1h-4zM22 14h5v1h-5zM28 14h1v1h-1zM1 15h2v1h-2zM4 15h2v1h-2zM7 15h1v1h-1zM15 15h2v1h-2zM21 15h1v1h-1zM23 15h2v1h-2zM27 15h2v1h-2zM0 16h2v1h-2zM4 16h1v1h-1zM6 16h2v1h-2zM9 16h5v1h-5zM16 16h2v1h-2zM19 16h3v1h-3zM25 16h1v1h-1zM27 16h2v1h-2zM0 17h2v1h-2zM5 17h1v1h-1zM7 17h6v1h-6zM14 17h3v1h-3zM19 17h2v1h-2zM22 17h3v1h-3zM26 17h2v1h-2zM0 18h1v1h-1zM2 18h2v1h-2zM5 18h3v1h-3zM10 18h1v1h-1zM12 18h1v1h-1zM18 18h2v1h-2zM23 18h2v1h-2zM27 18h1v1h-1zM0 19h2v1h-2zM3 19h3v1h-3zM7 19h2v1h-2zM16 19h1v1h-1zM19 19h1v1h-1zM22 19h1v1h-1zM27 19h2v1h-2zM3 20h1v1h-1zM5 20h2v1h-2zM8 20h2v1h-2zM11 20h6v1h-6zM18 20h7v1h-7zM26 20h3v1h-3zM9 21h2v1h-2zM12 21h1v1h-1zM14 21h1v1h-1zM16 21h2v1h-2zM19 21h2v1h-2zM24 21h1v1h-1zM28 21h1v1h-1zM0 22h7v1h-7zM9 22h1v1h-1zM11 22h7v1h-7zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h4v1h-4zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h2v1h-2zM14 24h2v1h-2zM18 24h1v1h-1zM20 24h7v1h-7zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM9 25h1v1h-1zM12 25h6v1h-6zM19 25h1v1h-1zM22 25h2v1h-2zM26 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM10 26h1v1h-1zM17 26h1v1h-1zM21 26h1v1h-1zM25 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM10 27h3v1h-3zM14 27h3v1h-3zM18 27h2v1h-2zM21 27h5v1h-5zM27 27h2v1h-2zM0 28h7v1h-7zM9 28h2v1h-2zM12 28h3v1h-3zM16 28h3v1h-3zM21 28h2v1h-2zM24 28h3v1h-3zM28 28h1v1h-1z"/></svg>
-          <span class="kai">扫码回到这里</span>
         </div>
         <div class="foot"><span class="kai" style="opacity:.6;font-size:13px">特别的一天</span><span class="foot-btns"><button class="btn" id="btnFlipBack">↻ 翻回正面</button><button class="btn" id="btnSaveCard">📸 保存此刻</button></span></div>
       </div>
@@ -1624,21 +1622,19 @@ function cardSvg() {
   const face = document.querySelector('.face.back'), fr = face.getBoundingClientRect();
   const W = 520, k = W / (fr.width || W), H = Math.round((fr.height || W) * k);
   const box = n => { const r = n.getBoundingClientRect(); return { x: (r.left - fr.left) * k, y: (r.top - fr.top) * k, w: r.width * k, h: r.height * k, cx: (r.left - fr.left + r.width / 2) * k, cy: (r.top - fr.top + r.height / 2) * k }; };
-  const art = box($('#backArt')), qr = box($('.qrcard svg')), capN = $('.qrcard span'), cap = box(capN);
+  const art = box($('#backArt')), qr = box($('.qrcard svg'));
   const foot = box(document.querySelector('.face.back .foot')), tagN = document.querySelector('.face.back .foot > span');
   const txt = [...document.querySelectorAll('.face.back .art h3, .face.back .art p')].map(n => {
     const b = box(n), cs = getComputedStyle(n), s = parseFloat(cs.fontSize) || 16;
     return `<text x="${num(b.cx)}" y="${num(b.cy + s * .36)}" text-anchor="middle" font-family="${KAI}" font-size="${s}" font-weight="${cs.fontWeight}" letter-spacing="${parseFloat(cs.letterSpacing) || 0}" fill="#5a3442" opacity="${cs.opacity}">${escXml(n.textContent)}</text>`;
   }).join('');
-  const cs = getComputedStyle(capN);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W * 2}" height="${H * 2}" viewBox="0 0 ${W} ${H}">
 <defs><linearGradient id="cbg" x1="0" y1="0" x2=".34" y2="1"><stop offset="0" stop-color="#ffe3ee"/><stop offset="1" stop-color="#fff4e0"/></linearGradient></defs>
 <rect width="${W}" height="${H}" fill="url(#cbg)"/>
 <svg x="${num(art.x)}" y="${num(art.y)}" width="${num(art.w)}" height="${num(art.h)}" viewBox="0 0 300 230">${$('#backArt').innerHTML}</svg>
 ${txt}
-<rect x="${num(qr.x - 6)}" y="${num(qr.y - 6)}" width="${num(qr.w + 12)}" height="${num(qr.h + cap.h + 10)}" rx="10" fill="#ffffff" fill-opacity=".78" stroke="#c8789a" stroke-opacity=".32"/>
+<rect x="${num(qr.x - 6)}" y="${num(qr.y - 6)}" width="${num(qr.w + 12)}" height="${num(qr.h + 10)}" rx="10" fill="#ffffff" fill-opacity=".78" stroke="#c8789a" stroke-opacity=".32"/>
 <svg x="${num(qr.x)}" y="${num(qr.y)}" width="${num(qr.w)}" height="${num(qr.h)}" viewBox="0 0 29 29" shape-rendering="crispEdges"><path d="${$('.qrcard path').getAttribute('d')}" fill="#4a2a35"/></svg>
-<text x="${num(cap.cx)}" y="${num(cap.cy + (parseFloat(cs.fontSize) || 9) * .36)}" text-anchor="middle" font-family="${KAI}" font-size="${parseFloat(cs.fontSize) || 9}" fill="#5a3442" opacity=".62">${escXml(capN.textContent)}</text>
 <path d="M0 ${num(foot.y)} H${W}" stroke="#c8789a" stroke-opacity=".35" stroke-dasharray="4 4"/>
 ${tagN ? `<text x="${num(box(tagN).x)}" y="${num(box(tagN).cy + 5)}" font-family="${KAI}" font-size="13" fill="#5a3442" opacity=".6">${escXml(tagN.textContent)}</text>` : ''}
 </svg>`;
