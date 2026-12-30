@@ -1257,6 +1257,7 @@ const boyBtn = $('#boyBtn');
 $('#boyImg').src = BOY_IMG;
 let singing = false, stopSong = null, songBuf = null, songUrl = '';
 let boySrc = null, boyEl = null;
+try { if (localStorage.getItem('bday-wished') === '1') boyBtn.hidden = false; } catch (e) {}
 const songBytes = () => {
   const bin = atob(SONG_B64.slice(SONG_B64.indexOf(',') + 1));
   const u = new Uint8Array(bin.length);
@@ -1562,7 +1563,7 @@ $('#wishGo').addEventListener('click', () => {
     const y0 = FX.H * 0.18; for (let k = 0; k < 34; k++) setTimeout(() => FX.stars(FX.W * 0.15 + k * FX.W * 0.022, y0 + k * 4, 1, { vy: 10, vx: 0, max: 0.9, col: '#fff' }), 900 + k * 22);
     setTimeout(() => { $('#wishTitle').textContent = '愿望已经送往星空 🌠'; }, 1200);
     setTimeout(() => {
-      $('#wishModal').classList.remove('modal-open'); AU.duck = 1; AU.updateVol(); App.wished = true; $('#boyBtn').hidden = false;
+      $('#wishModal').classList.remove('modal-open'); AU.duck = 1; AU.updateVol(); App.wished = true; $('#boyBtn').hidden = false; try { localStorage.setItem('bday-wished', '1'); } catch (e) {}
       $('#btnWish').textContent = '🌟 再许一个'; $('#btnBlow').classList.add('pulse'); hint('愿望收好啦，现在一口气吹灭蜡烛吧！');
     }, 3400);
   }, 1000);
